@@ -51,7 +51,7 @@ h2 span{color:var(--beige);font-style:italic}
 .stat small{color:var(--muted)}
 /* skills */
 #skills{background:var(--navy)}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:24px}
 .card{background:rgba(5,7,13,.55);border:1px solid rgba(230,216,189,.15);border-radius:20px;padding:30px;transition:.4s}
 .card:hover{transform:translateY(-8px);border-color:var(--beige);box-shadow:0 20px 40px rgba(0,0,0,.4)}
 .card h3{color:var(--beige);font-size:1.3rem;margin-bottom:16px}
@@ -65,7 +65,7 @@ h2 span{color:var(--beige);font-style:italic}
 .show .lvl i::after{width:var(--w)}
 /* projects */
 #projects{background:var(--black)}
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px}
 .pc{position:relative;padding:36px;border-radius:22px;background:linear-gradient(150deg,var(--navy2),var(--navy) 60%,var(--black));border:1px solid rgba(230,216,189,.15);overflow:hidden;transition:transform .3s,border-color .3s;transform-style:preserve-3d}
 .pc:hover{border-color:var(--beige)}
 .pc::before{content:attr(data-n);position:absolute;right:20px;top:0;font-family:'Playfair Display',serif;font-size:6rem;color:rgba(230,216,189,.07)}
@@ -119,3 +119,4 @@ html,body{overflow-x:hidden;max-width:100%}
 section,footer{overflow-x:clip}
 @media(max-width:820px){.rv.l{transform:translateX(-30px)}.rv.r{transform:translateX(30px)}}
 @media(hover:none){.glow{display:none}}
+@media(max-width:820px){.grid3{grid-template-columns:1fr}.grid3 .card{grid-column:auto!important}}
