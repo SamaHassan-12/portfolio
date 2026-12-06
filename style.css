@@ -113,3 +113,9 @@ footer{padding:26px;text-align:center;color:var(--muted);font-size:.8rem;border-
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media(max-width:820px){nav ul{display:none}.hero,.about{grid-template-columns:1fr}.orb{order:-1;width:260px;top:0}section{padding:90px 6%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* mobile overflow fix */
+html,body{overflow-x:hidden;max-width:100%}
+section,footer{overflow-x:clip}
+@media(max-width:820px){.rv.l{transform:translateX(-30px)}.rv.r{transform:translateX(30px)}}
+@media(hover:none){.glow{display:none}}
